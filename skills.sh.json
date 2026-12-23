@@ -6,6 +6,11 @@
       "title": "Planning",
       "description": "Skills for evaluating consequential implementation decisions.",
       "skills": ["deliberate"]
+    },
+    {
+      "title": "Implementation",
+      "description": "Skills for producing small, grounded, verifiable code changes.",
+      "skills": ["engineer-change"]
     }
   ]
 }

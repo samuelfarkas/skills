@@ -1,6 +1,6 @@
 ---
 name: writing-great-skills
-description: Designs, audits, and improves portable Agent Skills with evidence-backed discovery, structure, safety, runtime, and evaluation guidance. Use when reviewing or redesigning SKILL.md packages across Codex, Claude Code, OpenCode, or other clients, and alongside a platform skill creator when a new skill needs cross-client or A/B design; use the creator alone for routine scaffolding.
+description: Audit or improve SKILL.md packages for routing, portable workflows, and evaluation. Use also for cross-client or A/B skill design; use a platform skill creator for routine scaffolding.
 ---
 
 # Writing Great Skills
